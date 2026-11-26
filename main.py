@@ -3,7 +3,7 @@ import os
 OUT = "/output/entry.txt"
 
 # One line, 200 characters at most, no trailing newline.
-LINE = "Per my last email, this meeting could have been an email. Per this email, so could my attendance."
+LINE = "My Slack status has said 'In a meeting' since 2023. Attending one now would blow my cover."
 
 assert 1 <= len(LINE) <= 200
 
